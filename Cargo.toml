@@ -1,0 +1,19 @@
+[package]
+name = "totp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arboard = "3.7.0"
+crossterm = "0.29.0"
+data-encoding = "2.12.0"
+dirs = "7.0.0"
+hmac = "0.13.0"
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg"] }
+rqrr = "0.11.0"
+rust-ini = "0.21.3"
+sha1 = "0.11.0"
+sha2 = "0.11.3"
+
+[dev-dependencies]
+qrcode = { version = "0.15.0", default-features = false }
